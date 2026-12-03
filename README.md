@@ -29,12 +29,3 @@ Install Ollama and Python 3.12 (x64, also on Windows on ARM), then in the projec
 * A local LLM answers follow-ups from the log; a LangChain agent offers tool calling.
 
 Diagrams, feature spec and testing notes are in `docs/`.
-
-## Limitations
-Frames are sampled; alerts depend on caption accuracy; similar objects can merge; state resets on restart;
-dashboard search is keyword-based; captioning is far slower than real time on CPU.
-The images in `data/images` are drawn illustrations for the simulated day.
-
-## AI tools
-Claude generated the code, tests and documentation drafts from the assignment brief and guided setup and troubleshooting.
-Environment setup, video input, execution and demonstration were done by the author.
