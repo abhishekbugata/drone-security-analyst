@@ -1,0 +1,3 @@
+   1000 frames | ingest 7,547 fps | structured query 0.4 ms (0 rows) | text search 0.4 ms | 251 alerts
+  10000 frames | ingest 6,150 fps | structured query 1.7 ms (7 rows) | text search 0.8 ms | 1960 alerts
+ 100000 frames | ingest 6,297 fps | structured query 23.6 ms (106 rows) | text search 8.6 ms | 18061 alerts

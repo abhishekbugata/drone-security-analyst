@@ -1,0 +1,7 @@
+__pycache__/
+*.db
+demo.mp4
+.env
+video.*
+data/video_frames/
+data/video.jsonl

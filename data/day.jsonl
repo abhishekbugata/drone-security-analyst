@@ -1,0 +1,16 @@
+{"frame": 1, "time": "2026-12-02T00:01:00", "zone": "main gate", "altitude_m": 20, "battery_pct": 97, "description": "Person loitering near the main gate", "image": "data/images/frame_01.png"}
+{"frame": 2, "time": "2026-12-02T00:02:00", "zone": "main gate", "altitude_m": 20, "battery_pct": 94, "description": "Person standing at the main gate, looking around", "image": "data/images/frame_02.png"}
+{"frame": 3, "time": "2026-12-02T00:04:00", "zone": "main gate", "altitude_m": 20, "battery_pct": 91, "description": "Person peering through the main gate", "image": "data/images/frame_03.png"}
+{"frame": 4, "time": "2026-12-02T01:30:00", "zone": "back fence", "altitude_m": 20, "battery_pct": 88, "description": "Person climbing the back fence", "image": "data/images/frame_04.png"}
+{"frame": 5, "time": "2026-12-02T02:15:00", "zone": "driveway", "altitude_m": 20, "battery_pct": 85, "description": "White van parked on the driveway", "image": "data/images/frame_05.png"}
+{"frame": 6, "time": "2026-12-02T06:00:00", "zone": "yard", "altitude_m": 20, "battery_pct": 82, "description": "Empty yard, no person or vehicle visible", "image": "data/images/frame_06.png"}
+{"frame": 7, "time": "2026-12-02T08:10:00", "zone": "main gate", "altitude_m": 20, "battery_pct": 79, "description": "Blue Ford F150 entering through the main gate", "image": "data/images/frame_07.png"}
+{"frame": 8, "time": "2026-12-02T08:12:00", "zone": "garage", "altitude_m": 20, "battery_pct": 76, "description": "Blue Ford F150 parked at the garage", "image": "data/images/frame_08.png"}
+{"frame": 9, "time": "2026-12-02T09:30:00", "zone": "main gate", "altitude_m": 20, "battery_pct": 73, "description": "FedEx van at the main gate, courier carrying a package", "image": "data/images/frame_09.png"}
+{"frame": 10, "time": "2026-12-02T12:00:00", "zone": "garage", "altitude_m": 20, "battery_pct": 70, "description": "Blue Ford F150 spotted at garage", "image": "data/images/frame_10.png"}
+{"frame": 11, "time": "2026-12-02T12:03:00", "zone": "garage", "altitude_m": 20, "battery_pct": 67, "description": "Man walking beside a red car", "image": "data/images/frame_11.png"}
+{"frame": 12, "time": "2026-12-02T14:20:00", "zone": "yard", "altitude_m": 20, "battery_pct": 64, "description": "Dog running across the yard", "image": "data/images/frame_12.png"}
+{"frame": 13, "time": "2026-12-02T17:45:00", "zone": "main gate", "altitude_m": 20, "battery_pct": 61, "description": "Blue Ford F150 entering through the main gate", "image": "data/images/frame_13.png"}
+{"frame": 14, "time": "2026-12-02T19:00:00", "zone": "server shed", "altitude_m": 20, "battery_pct": 58, "description": "Smoke rising near the server shed", "image": "data/images/frame_14.png"}
+{"frame": 15, "time": "2026-12-02T21:00:00", "zone": "back fence", "altitude_m": 20, "battery_pct": 55, "description": "Broken fence panel; broken fence at the rear", "image": "data/images/frame_15.png"}
+{"frame": 16, "time": "2026-12-02T23:30:00", "zone": "garage", "altitude_m": 20, "battery_pct": 52, "description": "Black car parked at the garage with lights off", "image": "data/images/frame_16.png"}
